@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "name": "stout_and_stoutterm",
+  "members": [
+    {
+      "id": "stout",
+      "name": "stout",
+      "path": "/home/aceofjohn/Data/Repos/applications/stout",
+      "remote_url": "https://github.com/TPO-Code/stout.git",
+      "project_id": "mg4bxtfq",
+      "enabled": false
+    },
+    {
+      "id": "stoutterm",
+      "name": "stoutterm",
+      "path": "/home/aceofjohn/Data/Repos/libraries/stoutterm",
+      "remote_url": "https://github.com/TPO-Code/stoutterm.git",
+      "project_id": "5vnggg54",
+      "enabled": true
+    },
+    {
+      "id": "tpopyside",
+      "name": "TPOPyside",
+      "path": "/home/aceofjohn/Data/Repos/libraries/TPOPyside",
+      "remote_url": "https://github.com/TPO-Code/TPOPyside.git",
+      "project_id": "8t3q448j",
+      "enabled": true
+    }
+  ],
+  "member_enabled": true,
+  "roots": []
+}
